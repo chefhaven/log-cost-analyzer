@@ -1,0 +1,11 @@
+team,service,month,cost,budget
+platform,compute,2026-10,1240.50,1500.00
+platform,storage,2026-10,310.25,400.00
+platform,network,2026-10,95.40,150.00
+data,compute,2026-10,980.00,900.00
+data,storage,2026-10,720.80,600.00
+analytics,compute,2026-10,455.10,700.00
+analytics,storage,2026-10,210.00,300.00
+payments,compute,2026-10,1520.75,1400.00
+payments,network,2026-10,260.30,250.00
+payments,storage,2026-10,180.00,300.00
